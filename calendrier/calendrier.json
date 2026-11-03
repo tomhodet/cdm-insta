@@ -401,5 +401,844 @@
     "bonus": false,
     "evenement": null,
     "titre": "L'année d'un logement dans la baie"
+  },
+  {
+    "date": "2027-01-08",
+    "type": "image",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/08.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/08.jpg"
+    ],
+    "legende": "Un ciel clair sur la grève, la lumière basse : l'hiver est une belle saison dans la baie.\n\nLes herbus prennent des teintes d'argent, les chenaux brillent au soleil bas, et la mer se retire loin, très loin, sous de grands ciels.\n\nLa plupart des logements de Clés des Merveilles sont à Pontorson, au centre de la baie : en hiver aussi, la baie est tout près.\n\nEnvie de baie en hiver ? Dites-moi vos dates en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #baiedumontsaintmichel #hiver #normandie",
+    "alt_text": "Photo : la grève et les chenaux de la baie vus depuis le Mont-Saint-Michel au soleil couchant, une branche de pin en haut et les toits du village au premier plan. Logo CDM Conciergerie en haut. Libellé « Autour de la baie ». Titre : « L'hiver, dans la baie ».",
+    "id": "p022",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "L'hiver, dans la baie"
+  },
+  {
+    "date": "2027-01-12",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/12.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/12.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/12-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/12-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/12-04.jpg"
+    ],
+    "legende": "Votre annonce existe. Mais la voit-on vraiment ?\n\nLes voyageurs filtrent leurs recherches par équipement : wifi, lave-linge, parking, animaux acceptés. Un équipement oublié dans l'annonce, et votre logement sort de leur liste, même s'il a tout ce qu'il faut.\n\nLe bon réflexe en janvier : relire la liste des équipements, un par un, puis chercher votre logement comme un voyageur, avec ses filtres et ses dates. Les annonces sur Airbnb, Booking et Abritel font partie de ce que je fais pour les propriétaires de Clés des Merveilles.\n\nUn doute sur votre liste d'équipements ? Parlons-en en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #annonce",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un vase de fleurs séchées et du lin blanc près d'une fenêtre ; libellé « Propriétaires · votre annonce » ; titre « Mon annonce n'apparaît pas ? » et mention « Faites défiler ». Deuxième image : une baignoire et une plante dans une salle de bain au mur minéral ; carte « Pourquoi reste-t-elle invisible ? » : Souvent à cause des équipements. Le voyageur filtre sa recherche : wifi, lave-linge, parking, animaux acceptés. Ce qui n'est pas coché disparaît. Troisième image : des oreillers et des coussins à motifs bleus sur un lit, contre une tête de lit grise ; carte « Que vérifier en premier ? » : La liste des équipements, un par un. Un équipement ajouté se coche tout de suite, et se montre en photo s'il compte pour le séjour. Quatrième image : trois clés anciennes posées sur du lin ; libellé « Votre annonce » ; titre « Déclarer ce qui existe déjà » et mention « Écrivez-moi en message privé ».",
+    "id": "p023",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Mon annonce n'apparaît pas ?"
+  },
+  {
+    "date": "2027-01-15",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/15.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/15.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/15-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/15-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/15-04.jpg"
+    ],
+    "legende": "Un matin dans la baie : les prés-salés, les moutons, la grève, et le Mont qui sort peu à peu de la brume.\n\nMon conseil n'a pas changé : venir tôt, avant les autres, quand la baie se réveille. Mes voyageurs, chez Clés des Merveilles, logent pour la plupart à Pontorson, à 9 km du Mont à vol d'oiseau.\n\nEt pour marcher sur la grève, on part toujours avec un guide agréé.\n\nLes matins de la baie vous tentent ? Je vous lis en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #baiedumontsaintmichel #montsaintmichel #normandie",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : le Mont-Saint-Michel qui émerge d'une brume basse au-dessus des herbus ; libellé « Autour de la baie » ; titre « Un matin dans la baie » et mention « Faites défiler ». Deuxième image : des moutons qui marchent dans les prés-salés, le Mont-Saint-Michel derrière ; libellé « Les moutons » ; texte « Les troupeaux des prés-salés sortent avec le jour. ». Troisième image : le sable ridé de la grève, qui brille au soleil bas ; libellé « Le sable » ; texte « La lumière rase le sable mouillé. ». Quatrième image : les herbus et une passerelle sous un ciel nuageux ; libellé « Depuis les herbus » ; titre « Tôt le matin, la baie est à vous » et mention « Écrivez-moi en message privé ».",
+    "id": "p024",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Un matin dans la baie"
+  },
+  {
+    "date": "2027-01-19",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/19.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/19.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/19-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/19-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/19-04.jpg"
+    ],
+    "legende": "Les vacances d'hiver commencent le samedi 6 février et s'étalent sur un mois.\n\nZone C d'abord, puis A, puis B, celle de la Normandie et de la Bretagne, qui reprend le lundi 8 mars. Pour un logement dans la baie, ce sont des semaines de familles : un calendrier bien ouvert, un prix qui suit la demande, et quelques équipements pour les enfants, un lit parapluie, des jeux, un plaid en plus.\n\nVos dates personnelles, vous les bloquez quand vous voulez venir : c'est la règle pour tous les propriétaires de Clés des Merveilles.\n\nVos semaines de février sont prêtes ? Posez-moi la question en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #vacancesscolaires",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : une fenêtre sous la pluie et deux bougies allumées sur le rebord ; libellé « Propriétaires · février » ; titre « Les vacances de février » et mention « Faites défiler ». Deuxième image : des rochers dans l'écume ; carte « Zone par zone » : Zone C du 6 au 22 février, zone A du 13 février au 1er mars, zone B, celle de la Normandie et de la Bretagne, du 20 février au 8 mars. La 2e date est celle de la reprise. Troisième image : un plaid de laine enroulé, en gros plan ; carte « Beaucoup de familles » : Pendant ces vacances, beaucoup de familles voyagent : un lit parapluie, des jeux et un plaid en plus font la différence. Quatrième image : des rochers et l'eau qui écume, dans une lumière claire ; libellé « Une question ? » ; titre « Février se prépare en janvier » et mention « Écrivez-moi en message privé ».",
+    "id": "p025",
+    "serie": "saison",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Les vacances de février"
+  },
+  {
+    "date": "2027-01-22",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/22.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/22.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/22-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/22-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/22-04.jpg"
+    ],
+    "legende": "Votre logement est au bon endroit, et ses voyageurs ne se ressemblent pas tous.\n\nIl y a les curieux du Mont, bien sûr. Mais aussi les randonneurs du GR 34, les cyclistes qui arrivent par la Véloscénie ou la Vélomaritime, les familles, les groupes d'amis, et ceux qui viennent en train. Chacun cherche quelque chose de précis dans une annonce.\n\nAvant, pendant et après le séjour, c'est moi qui leur réponds, dans tous les logements de Clés des Merveilles.\n\nQui viendrait chez vous ? Racontez-moi votre logement en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #baiedumontsaintmichel",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : la grève à marée basse sous un ciel pastel ; libellé « Propriétaires · la clientèle » ; titre « Qui sont vos voyageurs ? » et mention « Faites défiler ». Deuxième image : l'abbaye du Mont-Saint-Michel au-dessus des remparts ; carte « Ils viennent pour le Mont ? » : Souvent. Près de 2,8 millions de visiteurs y sont venus en 2025. Beaucoup cherchent à dormir à quelques kilomètres, au calme. Troisième image : des rochers, la mer calme et une île au large, au-dessus d'une plage de sable ; carte « Et les autres ? » : Des randonneurs du GR 34, des cyclistes de la Véloscénie ou de la Vélomaritime, des familles, des groupes d'amis, et ceux qui viennent en train. Quatrième image : des rochers et des flaques sur la grève à marée basse, aux reflets roses du soir, en gros plan ; libellé « Votre logement » ; titre « Un territoire qui attire » et mention « Écrivez-moi en message privé ».",
+    "id": "p026",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Qui sont vos voyageurs ?"
+  },
+  {
+    "date": "2027-01-26",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/26.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/26.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/26-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/26-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/26-04.jpg"
+    ],
+    "legende": "La basse saison n'est pas une saison morte.\n\nLa baie reçoit des voyageurs toute l'année. En hiver, ils cherchent le calme : un week-end à deux, quelques jours de marche, les vacances en famille. Le prix, la durée minimum et l'annonce peuvent s'adapter à ces voyageurs-là.\n\nEt une maison occupée est chauffée, aérée, vérifiée. Le contrôle du logement après chaque départ fait partie de la formule de Clés des Merveilles.\n\nVotre logement reste fermé l'hiver ? Envoyez-moi un mot en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #bassesaison",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : une tasse, des bougies, une plante et un plaid tricoté près d'une fenêtre lumineuse ; libellé « Propriétaires · basse saison » ; titre « Un logement vide l'hiver ? » et mention « Faites défiler ». Deuxième image : le Mont-Saint-Michel vu du ciel dans une lumière dorée ; carte « Qui vient hors saison ? » : Des voyageurs qui cherchent le calme : un week-end à deux, quelques jours de marche, les vacances d'hiver en famille. Troisième image : une salle de bain claire, une baignoire près d'une fenêtre à cadre de bois ; carte « Et le logement, il tient l'hiver ? » : Un logement occupé est chauffé, aéré, vérifié. C'est souvent mieux qu'une maison fermée pendant des mois. Quatrième image : une baignoire derrière des voilages blancs ; libellé « L'hiver aussi » ; titre « L'hiver aussi a ses voyageurs » et mention « Écrivez-moi en message privé ».",
+    "id": "p027",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Un logement vide l'hiver ?"
+  },
+  {
+    "date": "2027-01-29",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/29.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/29.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/29-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/29-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-01/29-04.jpg"
+    ],
+    "legende": "Un belvédère que peu de voyageurs connaissent : le Mont-Dol.\n\nCette butte se dresse au milieu des marais, près de Dol-de-Bretagne, à 18 km de Pontorson à vol d'oiseau. Une courte montée, une vue sur toute la baie, et une légende à raconter aux enfants en chemin.\n\nUne sortie pour un après-midi d'hiver, quand le ciel est clair. Pour un groupe, le minibus de 9 places fait partie des services que je propose avec Clés des Merveilles, sur demande.\n\nUne question sur le Mont-Dol ? Demandez-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #montdol #baiedumontsaintmichel #bretagne",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : une rue de maisons de granit au Mont-Dol ; libellé « Au Mont-Dol » ; titre « Le Mont-Dol, vous connaissez ? » et mention « Faites défiler ». Deuxième image : la butte du Mont-Dol, ses arbres et ses rochers, une croix au sommet, sous un ciel nuageux ; carte « C'est quoi ? » : Une butte isolée au milieu des marais, près de Dol-de-Bretagne, à 18 km de Pontorson à vol d'oiseau. Du sommet, la vue porte sur toute la baie. Troisième image : des maisons de granit aux volets bleus, au Mont-Dol ; carte « Et la légende ? » : On y raconte un combat entre saint Michel et le diable. De quoi animer la montée avec les enfants. Quatrième image : un grand ciel de nuages clairs, une bande de marais tout en bas ; libellé « Une idée de sortie » ; titre « Une courte montée, un grand ciel » et mention « Écrivez-moi en message privé ».",
+    "id": "p028",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Le Mont-Dol, vous connaissez ?"
+  },
+  {
+    "date": "2027-02-02",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/02.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/02-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/02-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/02-04.jpg"
+    ],
+    "legende": "Aujourd'hui, c'est la Journée mondiale des zones humides. La baie en est une, et pas des moindres.\n\nClassée site Ramsar, elle compte parmi les plus vastes prés salés de France : les herbus, que la mer recouvre aux grandes marées, et que l'on longe en allant vers le Mont.\n\nPour la garder vivante, on reste sur les chemins et on observe de loin. Les vélos livrés au logement arrivent avec un parcours GPS : de quoi découvrir la baie sans quitter les chemins. Je les propose à mes voyageurs de Clés des Merveilles.\n\nEnvie de la découvrir à vélo ? Un message privé suffit.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #baiedumontsaintmichel #zoneshumides #naturenormandie",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : les chenaux de la baie et le sable doré, avec l'ombre du Mont-Saint-Michel posée sur la grève ; libellé « 2 février · zones humides » ; titre « La baie, une zone humide » et mention « Faites défiler ». Deuxième image : un ciel rose au-dessus des eaux de la baie au crépuscule ; carte « Une journée mondiale » : Chaque 2 février, la Journée mondiale des zones humides rappelle la date de la convention de Ramsar. La baie est classée site Ramsar. Troisième image : la grève vide à marée basse vue depuis le Mont, la mer au loin ; carte « Restez sur les chemins » : Pour préserver la baie : restez sur les chemins, gardez vos distances avec la faune, et votre chien près de vous. Quatrième image : du sable mouillé de la grève en gros plan, avec ses petits reliefs ; libellé « Zones humides » ; titre « Une baie vivante, à préserver » et mention « Écrivez-moi en message privé ».",
+    "id": "p029",
+    "serie": "saison",
+    "bonus": false,
+    "evenement": null,
+    "titre": "La baie, une zone humide"
+  },
+  {
+    "date": "2027-02-05",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/05.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/05.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/05-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/05-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/05-04.jpg"
+    ],
+    "legende": "La baie parle toutes les langues, ou presque.\n\nLe Mont attire des voyageurs du monde entier, et une partie d'entre eux dort dans les environs. Une annonce traduite, des réponses dans leur langue et un livret clair font toute la différence, surtout avant la réservation, quand ils hésitent encore.\n\nChez Clés des Merveilles, les échanges dans la langue du voyageur font partie de la formule.\n\nDes voyageurs étrangers vous écrivent ? Je vous réponds en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #accueil",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : des voilages blancs dans la lumière ; libellé « Propriétaires · l'accueil » ; titre « Et les voyageurs étrangers ? » et mention « Faites défiler ». Deuxième image : un drap gris sur un drap blanc ; carte « Ils sont nombreux ? » : Le Mont-Saint-Michel attire des visiteurs du monde entier. Une annonce traduite élargit le nombre de voyageurs possibles. Troisième image : des oreillers blancs sur un lit, en gros plan ; carte « Et sur place ? » : Un livret en anglais, des pictogrammes clairs pour le chauffage ou le tri. Et des réponses dans leur langue, avant, pendant et après le séjour : c'est dans ma formule. Quatrième image : des draps et des oreillers blancs ; libellé « L'accueil » ; titre « Bienvenue, welcome, willkommen » et mention « Écrivez-moi en message privé ».",
+    "id": "p031",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Et les voyageurs étrangers ?"
+  },
+  {
+    "date": "2027-02-09",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/09.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/09.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/09-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/09-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/09-04.jpg"
+    ],
+    "legende": "Rejoindre le Mont sans chercher où se garer, c'est possible depuis Pontorson.\n\nUn bus part de la gare et vous dépose près de l'entrée du village. Depuis les parkings, une navette gratuite fait le trajet, ou vous marchez, et le Mont grandit à chaque pas.\n\nC'est l'avantage de loger à Pontorson, avec Clés des Merveilles : le bus vers le Mont part de la gare de la ville. Les horaires changent avec les saisons, regardez-les la veille.\n\nVous venez sans voiture ? Dites-moi d'où vous arrivez, en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #montsaintmichel #baiedumontsaintmichel #sansvoiture",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : la silhouette du Mont-Saint-Michel au crépuscule ; libellé « Venir au Mont » ; titre « Le Mont sans voiture ? » et mention « Faites défiler ». Deuxième image : un champ bordé d'une haie et de grands arbres ; carte « Depuis Pontorson ? » : Un bus part de la gare de Pontorson et rejoint le Mont. Il vous dépose près de l'entrée du village. Troisième image : le Mont-Saint-Michel et la passerelle qui y mène ; carte « Et depuis les parkings ? » : Une navette gratuite vous dépose à quelques minutes à pied de l'entrée. À pied, la marche est longue mais facile : le Mont grandit à chaque pas. Quatrième image : le Mont-Saint-Michel derrière des herbes dorées ; libellé « Venir au Mont » ; titre « Laisser la voiture, garder la vue » et mention « Écrivez-moi en message privé ».",
+    "id": "p030",
+    "serie": "voyageurs",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Le Mont sans voiture ?"
+  },
+  {
+    "date": "2027-02-12",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/12.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/12.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/12-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/12-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/12-04.jpg"
+    ],
+    "legende": "Un bon avis se prépare bien avant le départ.\n\nSur Airbnb, les voyageurs notent la propreté, l'exactitude de l'annonce, l'arrivée, la communication, l'emplacement et le rapport qualité-prix. La plupart de ces points se jouent avant même l'arrivée : une annonce exacte, des réponses claires, un logement prêt.\n\nPour les propriétaires de Clés des Merveilles, le ménage contrôlé et les échanges avec les voyageurs sont inclus.\n\nUne question sur vos avis ? Laissez-moi un message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #avisclients",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : une chambre aux tons naturels, coussins rayés sur un lit clair ; libellé « Propriétaires · les avis » ; titre « Comment avoir de bons avis ? » et mention « Faites défiler ». Deuxième image : un oreiller blanc rayé par l'ombre des stores, en gros plan ; carte « Qu'est-ce qui est noté ? » : Sur Airbnb : la propreté, l'exactitude de l'annonce, l'arrivée, la communication, l'emplacement et le rapport qualité-prix. Troisième image : une tasse sur une table au soleil, près d'une fenêtre ; carte « Le plus important ? » : L'exactitude. Un voyageur pardonne un détail, rarement une annonce qui promet plus que la réalité. Quatrième image : un lit blanc rayé par l'ombre des stores ; libellé « Les avis » ; titre « Promettre juste, accueillir bien » et mention « Écrivez-moi en message privé ».",
+    "id": "p034",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Comment avoir de bons avis ?"
+  },
+  {
+    "date": "2027-02-14",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/14.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/14.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/14-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/14-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/14-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/14-05.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/14-06.jpg"
+    ],
+    "legende": "Bonne Saint-Valentin à vous deux.\n\nQuelques idées pour prendre le temps : le Mont au coucher du soleil depuis les herbus, les remparts de Saint-Malo, à 40 km de Pontorson à vol d'oiseau, et le soir, une table réservée à Pontorson.\n\nPour mes voyageurs de Clés des Merveilles, le séjour romantique se prépare sur demande : petites attentions et surprise.\n\nUne date à fêter à deux ? Écrivez-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #saintvalentin #baiedumontsaintmichel #weekendadeux",
+    "alt_text": "Carrousel de six images, logo CDM Conciergerie en haut de chaque image. Première image : un bouquet de roses orangées et de tulipes ; titre « Le 14 février, prendre le temps » et mention « Faites défiler ». Deuxième image : les remparts et les toits du Mont-Saint-Michel, drapeaux au vent, sous un ciel rose ; texte « Le Mont au coucher du soleil, à deux. ». Troisième image : la ville close de Saint-Malo qui se reflète dans l'eau au soleil couchant ; texte « Les remparts, la mer tout autour. ». Quatrième image : des bougies et des fleurs blanches sur une table claire ; texte « Un dîner à deux, la table réservée pour vous. ». Cinquième image : des roses anciennes roses en gros plan ; carte « Le séjour romantique » : Petites attentions et surprise, sur demande. Dites-moi l'occasion par message. Sixième image : un vieux gréement au large, au coucher du soleil ; titre « Bonne Saint-Valentin, à vous deux » et mention « Écrivez-moi en message privé ».",
+    "id": "p033",
+    "serie": "evenement",
+    "bonus": true,
+    "evenement": "Saint-Valentin",
+    "titre": "Le 14 février, prendre le temps"
+  },
+  {
+    "date": "2027-02-16",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/16.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/16.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/16-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/16-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/16-04.jpg"
+    ],
+    "legende": "Pour changer de point de vue sur la baie : Avranches, sur sa colline.\n\nLa ville garde au Scriptorial les manuscrits copiés au Mont au Moyen Âge. Et son jardin des Plantes ouvre un grand belvédère sur la baie. Regardez les horaires du musée avant de partir.\n\nAvranches est à 18 km de Pontorson à vol d'oiseau : une demi-journée depuis la plupart des logements de Clés des Merveilles.\n\nAvranches est sur votre liste ? Je vous lis volontiers en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #avranches #baiedumontsaintmichel #normandie",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : la baie côté normand vue depuis le Mont-Saint-Michel : grève, eau calme et herbus sous un ciel clair ; libellé « Autour de la baie » ; titre « Une journée à Avranches » et mention « Faites défiler ». Deuxième image : la plage de Genêts, ses ganivelles et ses oyats, le Mont-Saint-Michel tout petit à l'horizon ; carte « C'est loin ? » : Avranches est à 18 km de Pontorson, à vol d'oiseau, sur les hauteurs qui dominent la baie, côté normand. Troisième image : la baie côté normand : l'eau calme, les herbus et la côte au loin, sous un ciel clair ; carte « Et pour la vue ? » : Le jardin des Plantes ouvre un belvédère sur toute la baie du Mont-Saint-Michel. Quatrième image : le Mont-Saint-Michel en noir et blanc, en gros plan ; libellé « Une idée de sortie » ; titre « Les manuscrits du Mont » et mention « Écrivez-moi en message privé ».",
+    "id": "p035",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Une journée à Avranches"
+  },
+  {
+    "date": "2027-02-19",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/19.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/19.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/19-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/19-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/19-04.jpg"
+    ],
+    "legende": "Tout se joue en une image.\n\nDans les résultats de recherche, la première photo est celle que le voyageur voit d'abord. Choisissez-la avec soin : la pièce la plus lumineuse, la plus belle vue, prise en plein jour. Le reste de l'annonce ne sera lu que si elle donne envie.\n\nChez Clés des Merveilles, la première photo de votre logement compte sur les trois plateformes : Airbnb, Booking et Abritel.\n\nVous hésitez sur votre première photo ? Montrez-la-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #annonce",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un salon clair, canapé gris, plaid blanc et tables basses en bois ; libellé « Propriétaires · votre annonce » ; titre « La première photo, ça compte ? » et mention « Faites défiler ». Deuxième image : un lit aux oreillers blancs et une lampe de chevet ; carte « Laquelle choisir ? » : La pièce la plus lumineuse, la plus belle vue, prise en plein jour, rideaux ouverts. C'est elle qui apparaît en premier dans les résultats de recherche. Troisième image : une lampe allumée, des plantes et le coin d'un canapé gris aux coussins blancs ; carte « Et les suivantes ? » : Une photo par pièce au moins, puis les détails : la vue, le jardin, le coin lecture. Le voyageur doit reconnaître le logement en arrivant. Quatrième image : des voilages éclairés par le soleil ; libellé « Votre annonce » ; titre « Une photo vaut un clic » et mention « Écrivez-moi en message privé ».",
+    "id": "p036",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "La première photo, ça compte ?"
+  },
+  {
+    "date": "2027-02-23",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/23.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/23.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/23-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/23-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/23-04.jpg"
+    ],
+    "legende": "Il y a des jours où la mer remonte les rivières en formant une vague. On l'appelle le mascaret.\n\nC'est l'un des spectacles des grandes marées dans la baie. Il passe un peu avant la pleine mer, et se regarde depuis les rives, jamais depuis la grève. Le calendrier officiel des marées du Mont, publié chaque année, donne les horaires.\n\nDepuis Pontorson, le Mont est à 9 km à vol d'oiseau. Mes voyageurs de Clés des Merveilles peuvent donc arriver en avance.\n\nUne grande marée en vue ? Parlons de vos dates en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #baiedumontsaintmichel #mascaret #maree",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un ciel d'orage doré qui se reflète sur le sable mouillé ; libellé « Phénomène de la baie » ; titre « Le mascaret, la vague qui remonte » et mention « Faites défiler ». Deuxième image : un goéland posé sur un rocher, fond clair ; carte « Une vague de marée » : Aux grandes marées, le flot remonte les rivières de la baie à contre-courant, en formant une vague. On la regarde depuis la terre ferme, au bord des rivières ou près du Mont. Troisième image : l'eau calme d'un marais littoral entre les herbes, à la tombée du jour ; carte « On peut s'approcher ? » : Restez sur les rives. Aller seul dans la baie est extrêmement dangereux, même près du Mont : le courant peut faire perdre l'équilibre. Quatrième image : le Mont-Saint-Michel et son reflet au coucher du soleil ; libellé « Les grandes marées » ; titre « Regarder la mer remonter la rivière » et mention « Écrivez-moi en message privé ».",
+    "id": "p032",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Le mascaret, la vague qui remonte"
+  },
+  {
+    "date": "2027-02-26",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/26.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/26.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/26-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/26-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-02/26-04.jpg"
+    ],
+    "legende": "Oui, et je vous le dis franchement.\n\nLouer soi-même son logement, c'est possible, et beaucoup le font bien. Ce qui compte, c'est le temps que vous voulez y passer : les messages, les arrivées, le ménage d'un séjour à l'autre, le linge, les samedis de rotation.\n\nSi la réponse est « peu », Clés des Merveilles est là pour ça, avec une seule interlocutrice : moi.\n\nVous hésitez encore ? Racontez-moi votre situation en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #conciergerie #locationsaisonniere",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : des croissants sur une assiette et une plante près d'une fenêtre ; libellé « Propriétaires » ; titre « Je peux le faire moi-même ? » et mention « Faites défiler ». Deuxième image : un panier à linge rempli ; carte « Qu'est-ce qui prend du temps ? » : Les messages, les arrivées, le ménage d'un séjour à l'autre, le linge, les petits achats. Et souvent le samedi, quand tout le monde part et arrive. Troisième image : un lit aux draps froissés, en gros plan ; carte « Alors, quand se faire aider ? » : Quand vous habitez loin, quand les séjours s'enchaînent, ou quand vous voulez simplement retrouver vos week-ends. Quatrième image : une aigrette dans l'eau d'un marais, au pied de hautes herbes ; libellé « Votre temps » ; titre « Votre temps a de la valeur » et mention « Écrivez-moi en message privé ».",
+    "id": "p037",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Je peux le faire moi-même ?"
+  },
+  {
+    "date": "2027-03-02",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/02.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/02-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/02-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/02-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/02-05.jpg"
+    ],
+    "legende": "Entre les séjours, il y a un moment que les voyageurs ne voient pas : le contrôle du logement.\n\nIl fait partie de ma formule, pour chaque logement de Clés des Merveilles, avec le ménage contrôlé. Il sert le voyageur suivant, qui trouve un logement propre et complet. Et il vous sert aussi : un petit souci repéré tôt ne devient pas un gros problème.\n\nUne question sur ce contrôle ? Posez-la-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #conciergerie #proprietaire #coulisses",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : une clé et sa ficelle sur une table en bois ; titre « Après chaque départ, un contrôle » et mention « Faites défiler ». Deuxième image : une main gantée tient un vaporisateur ; carte « Inclus pour tous » : Dans la formule, chaque départ est suivi d'un contrôle du logement, et le ménage est contrôlé. Troisième image : une serviette blanche sur un anneau, contre un mur de pierre ; carte « Un logement prêt » : Le voyageur suivant trouve un logement propre et complet. Quatrième image : une baignoire et une plante dans une salle de bain au mur minéral ; carte « Un souci repéré tôt » : Une fuite qui commence, un objet abîmé, une ampoule grillée : repéré tôt, un petit souci ne devient pas un gros problème. Cinquième image : un lit au linge blanc et une lampe de bureau sur la table de chevet, contre un mur clair ; titre « Chaque départ, un regard attentif » et mention « Écrivez-moi en message privé ».",
+    "id": "p038",
+    "serie": "coulisses",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Après chaque départ, un contrôle"
+  },
+  {
+    "date": "2027-03-05",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/05.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/05.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/05-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/05-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/05-04.jpg"
+    ],
+    "legende": "Fêter un anniversaire loin de chez soi, sans rien avoir à porter.\n\nSur demande, l'attention anniversaire est prête pour le jour J : gâteau, bougies, ballons et un cadeau. Je l'organise pour les voyageurs de Clés des Merveilles qui me le disent assez tôt.\n\nUn anniversaire en vue ? Demandez-le-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #anniversaire #baiedumontsaintmichel #sejournormandie",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : des pavots blancs dans un vase, fond beige ; libellé « Sur demande » ; titre « Un anniversaire pendant le séjour ? » et mention « Faites défiler ». Deuxième image : trois cappuccinos et des plantes sur une table en bois ; carte « C'est possible ? » : Oui, sur demande. Gâteau, bougies, ballons et un cadeau, pour le jour J. Prévenez-moi assez tôt. Troisième image : un canapé clair, des coussins colorés et un plaid de fourrure ; carte « Et pour un groupe ? » : Les grandes maisons se prêtent aux anniversaires entre amis, avec une règle : une fête calme, qui respecte les voisins. Quatrième image : du champagne versé dans deux coupes ; libellé « Sur demande » ; titre « Le jour J, tout est prêt » et mention « Écrivez-moi en message privé ».",
+    "id": "p041",
+    "serie": "voyageurs",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Un anniversaire pendant le séjour ?"
+  },
+  {
+    "date": "2027-03-09",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/09.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/09.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/09-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/09-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/09-04.jpg"
+    ],
+    "legende": "Avant tout tarif, je viens voir votre logement, à Pontorson ou dans la baie.\n\nJe regarde l'équipement, les couchages, ce qui plaira aux voyageurs et ce qui manque. Vous me dites ce que vous en attendez, et les dates que vous voulez garder.\n\nC'est toujours ainsi que je commence, chez Clés des Merveilles : on se parle d'abord au téléphone, je viens ensuite, et le tarif arrive après, clair et sans engagement. Vous décidez à votre rythme.\n\nPour fixer cette première visite, un message privé suffit.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #conciergerie #locationsaisonniere",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : une clé dans la serrure d'une vieille porte ; libellé « Propriétaires · premier contact » ; titre « Le premier rendez-vous » et mention « Faites défiler ». Deuxième image : une baignoire îlot et sa robinetterie près d'un voilage ; carte « Le logement » : Je viens le voir, à Pontorson ou dans la baie : l'équipement, les couchages, ce qui plaira aux voyageurs, ce qui manque. Troisième image : une clé dans la serrure d'une vieille porte, sous la poignée en laiton ; carte « Vos besoins, vos dates » : Ce que vous attendez du logement, et les dates que vous voulez garder pour vous. Quatrième image : une rue en pente bordée de maisons, la mer au loin ; libellé « Une question ? » ; titre « D'abord, on se rencontre » et mention « Écrivez-moi en message privé ».",
+    "id": "p040",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Le premier rendez-vous"
+  },
+  {
+    "date": "2027-03-12",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/12.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/12.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/12-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/12-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/12-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/12-05.jpg"
+    ],
+    "legende": "Venir dans la baie sans voiture, c'est possible.\n\nPontorson a sa gare, reliée à Caen et à Rennes, et directement à Paris certains jours, selon la saison. De là, un bus rejoint le Mont.\n\nPour mes voyageurs en groupe, Clés des Merveilles propose un minibus de 9 places, qui peut attendre à la gare, sur demande.\n\nVous venez en train ? Je réponds à vos questions de trajet en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #train #baiedumontsaintmichel #sansvoiture",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : la route-passerelle qui mène au Mont-Saint-Michel, sous un ciel rose ; titre « Venir en train ? » et mention « Faites défiler ». Deuxième image : une valise en aluminium en gros plan ; carte « Il y a une gare ? » : Oui, la gare de Pontorson Mont-Saint-Michel, desservie par les TER entre Caen et Rennes. Troisième image : un clocher de village au loin dans la brume ; carte « Et depuis Paris ? » : Depuis Paris, des trains directs circulent certains jours, selon la saison. Sinon, on passe par Rennes ou par Caen. Quatrième image : le Mont-Saint-Michel au bout de la route-passerelle, sous un ciel rose ; carte « Et ensuite ? » : Un bus relie la gare au Mont. Et sur demande, un minibus de 9 places peut attendre votre groupe à la gare de Pontorson. Cinquième image : un chemin dans les herbes sous un ciel de couchant ; titre « Le train, jusqu'à la baie » et mention « Écrivez-moi en message privé ».",
+    "id": "p039",
+    "serie": "voyageurs",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Venir en train ?"
+  },
+  {
+    "date": "2027-03-16",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/16.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/16.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/16-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/16-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/16-04.jpg"
+    ],
+    "legende": "Plein toute l'année ? Ce n'est pas forcément bon signe.\n\nLe bon prix se compare aux logements voisins, aux mêmes dates. Il bouge avec les saisons, les week-ends et les vacances. Un calendrier complet très tôt mérite qu'on regarde son tarif de plus près.\n\nAvant le printemps, c'est le moment de faire le point. Les annonces de Clés des Merveilles, je les publie sur Airbnb, Booking et Abritel : le prix se regarde sur les trois.\n\nVotre tarif vous laisse un doute ? On le regarde ensemble, en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #tarif",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : une longère de pierre couverte de lierre, ses lucarnes et ses volets gris ; libellé « Propriétaires · le prix » ; titre « Mon prix est-il le bon ? » et mention « Faites défiler ». Deuxième image : un textile blanc en gros plan ; carte « Comment le savoir ? » : En regardant les logements comparables du secteur, aux mêmes dates : même capacité, mêmes équipements. Troisième image : des voilages et des rideaux près d'un lit blanc ; carte « Un seul prix toute l'année ? » : Non. Un week-end de mai, un mardi de novembre et le 15 août ne valent pas le même prix. Quatrième image : une baignoire îlot dans une pièce épurée ; libellé « Le prix » ; titre « Le bon prix change avec la saison » et mention « Écrivez-moi en message privé ».",
+    "id": "p042",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Mon prix est-il le bon ?"
+  },
+  {
+    "date": "2027-03-19",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/19.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/19.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/19-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/19-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/19-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/19-05.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/19-06.jpg"
+    ],
+    "legende": "Le printemps arrive samedi, et la baie le sent déjà.\n\nLes journées s'allongent, les oiseaux migrateurs passent, et les premières fleurs sortent dans les jardins. Les vacances de printemps commencent le 3 avril pour la première zone ; la Normandie et la Bretagne partent le 17 avril.\n\nPour mes voyageurs de Clés des Merveilles, Pontorson est un bon point de départ : le Mont n'est qu'à 9 km, à vol d'oiseau. Si vous venez à ces dates, dites-moi tôt ce dont vous aurez besoin sur place.\n\nEnvoyez-moi vos dates de printemps en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #printemps #baiedumontsaintmichel #normandie",
+    "alt_text": "Carrousel de six images, logo CDM Conciergerie en haut de chaque image. Première image : des marguerites dans un pré au soleil couchant ; titre « Le printemps revient sur la baie » et mention « Faites défiler ». Deuxième image : des cerisiers en fleurs sous un ciel bleu ; carte « Le printemps commence » : L'équinoxe tombe le samedi 20 mars. Troisième image : un goéland qui crie, en gros plan ; carte « Les migrateurs passent » : La baie est un site d'importance internationale pour les oiseaux migrateurs. Quatrième image : un bouquet de dahlias blancs dans un vase ; carte « Du 3 avril au 3 mai » : Selon les zones, les vacances de printemps s'étalent du 3 avril au 3 mai. Cinquième image : un bouquet de roses pêche dans un vase en verre ; texte « Des fleurs sur la table, et les fenêtres qu'on rouvre. ». Sixième image : le Mont-Saint-Michel derrière des fleurs jaunes, sous un ciel bleu ; titre « Les beaux jours reviennent » et mention « Écrivez-moi en message privé ».",
+    "id": "p043",
+    "serie": "saison",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Le printemps revient sur la baie"
+  },
+  {
+    "date": "2027-03-23",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/23.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/23.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/23-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/23-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/23-04.jpg"
+    ],
+    "legende": "Pour une journée dehors, sans chercher où déjeuner.\n\nLa lunch box se demande pour vos sorties : une étape du GR 34, une balade à vélo, ou une excursion à la journée. Dites-moi la date et le nombre de personnes, à l'avance.\n\nElle fait partie des services sur demande que j'ai réunis pour Clés des Merveilles.\n\nDemandez la vôtre en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #randonnee #baiedumontsaintmichel #piquenique",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un panier et une serviette sur une plage de galets ; libellé « Sur demande » ; titre « La lunch box, pour la journée » et mention « Faites défiler ». Deuxième image : une côte au coucher du soleil, vue d'un sentier planté de pins ; libellé « Sur le sentier » ; texte : « Une étape à la journée, le sac léger. » Troisième image : le même panier en osier, de plus près ; libellé « Pour quoi faire ? » ; carte : « Partir léger » Une étape du GR 34, une balade à vélo ou une excursion : demandez la lunch box à l'avance, avec la date et le nombre de personnes. Quatrième image : l'écume d'une vague sur le sable blond ; libellé « Une demande ? » ; titre « Le déjeuner, dans le sac » et mention « Écrivez-moi en message privé ».",
+    "id": "p058",
+    "serie": "voyageurs",
+    "bonus": false,
+    "evenement": null,
+    "titre": "La lunch box, pour la journée"
+  },
+  {
+    "date": "2027-03-26",
+    "type": "image",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/26.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/26.jpg"
+    ],
+    "legende": "Le linge, c'est souvent la première question des propriétaires.\n\nDans ma formule, il se prévoit sur étude préalable de vos besoins : nombre de couchages, rythme des séjours. Comme le ménage, il est réglé par les voyageurs via les plateformes. Je fais la même étude pour chaque logement de Clés des Merveilles.\n\nUne question sur le linge ? Je vous explique tout en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #linge #proprietaire #locationsaisonniere",
+    "alt_text": "Photo : des serviettes blanches pliées en pile. Logo CDM Conciergerie en haut.",
+    "id": "p045",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": ""
+  },
+  {
+    "date": "2027-03-28",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/28.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/28.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/28-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/28-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/28-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/28-05.jpg"
+    ],
+    "legende": "Joyeuses Pâques à tous.\n\nCette nuit, on a avancé les montres : les soirées sont plus longues, et le printemps s'installe pour de bon. Avec le lundi de Pâques, c'est un long week-end pour prendre l'air dans la baie : la voie verte jusqu'au Mont, à plat et en famille, ou le coucher du soleil depuis les herbus.\n\nJe souhaite un bon week-end à tous les voyageurs de Clés des Merveilles : depuis Pontorson, le Mont est tout près, à 9 km à vol d'oiseau.\n\nUn week-end dans la baie vous tente ? Écrivez-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #paques #baiedumontsaintmichel #printemps",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : un bouquet de jacinthes et de narcisses dans un pichet blanc ; libellé « 28 mars » ; titre « Pâques, les soirs s'allongent » et mention « Faites défiler ». Deuxième image : le soleil couchant sur l'eau et une jetée ; texte : « On a avancé les montres : place aux longues soirées. » Troisième image : un bouquet de tulipes roses dans un vase en verre ; texte : « Le lundi de Pâques, un jour de plus pour la baie. » Quatrième image : une branche de fleurs roses sur un ciel pâle ; texte : « Les premières fleurs du printemps. » Cinquième image : un nid garni d'œufs sur une table claire ; titre « Joyeuses Pâques, à tous » et mention « Écrivez-moi en message privé ».",
+    "id": "p046",
+    "serie": "evenement",
+    "bonus": true,
+    "evenement": "Pâques",
+    "titre": "Pâques, les soirs s'allongent"
+  },
+  {
+    "date": "2027-03-30",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/30.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/30.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/30-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/30-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-03/30-04.jpg"
+    ],
+    "legende": "Les premières vacances de printemps commencent samedi : c'est le moment d'un dernier tour du logement.\n\nChauffage, eau chaude, literie, ampoules, détecteur de fumée, jardin : tout se vérifie avant l'arrivée des familles. Puis une annonce rafraîchie, avec des photos à jour et un calendrier ouvert assez loin.\n\nLes annonces sur Airbnb, Booking et Abritel font partie de ma formule, pour toutes les maisons de Clés des Merveilles.\n\nVous rouvrez votre logement ce printemps ? Parlons-en en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #printemps",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : des tulipes roses sur un plancher gris ; libellé « Propriétaires · avant la saison » ; titre « Ouvrir la saison, par où commencer ? » et mention « Faites défiler ». Deuxième image : des tulipes roses sur fond blanc, vues de près ; libellé « Vos questions » ; carte : « Quand s'y prendre ? » Dès maintenant : les premières vacances de printemps commencent samedi, les nôtres le 17 avril. Le temps de vérifier, de réparer et de mettre l'annonce à jour. Troisième image : une maison de pierre aux volets bleus et au lierre ; libellé « Vos questions » ; carte : « Que vérifier ? » Le chauffage, l'eau chaude, la literie, les ampoules, le détecteur de fumée, le jardin. Puis l'annonce : des photos et des équipements à jour. Quatrième image : les mêmes tulipes sur fond blanc ; libellé « Avant la saison » ; titre « Une saison, ça se prépare » et mention « Écrivez-moi en message privé ».",
+    "id": "p047",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Ouvrir la saison, par où commencer ?"
+  },
+  {
+    "date": "2027-04-02",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/02.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/02-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/02-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/02-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/02-05.jpg"
+    ],
+    "legende": "Pontorson est au centre de la baie : de là, chaque journée part dans une autre direction.\n\nPour mes voyageurs de Clés des Merveilles, voici les distances depuis Pontorson, à vol d'oiseau : le Mont-Saint-Michel à 9 km, Dol-de-Bretagne et Avranches à 18 km, Cancale à 29 km, Granville et Fougères à 32 km, Saint-Malo à 40 km, Dinan à 41 km, Rennes à 50 km.\n\nNeuf idées de journées, sans changer de logement.\n\nQuelle journée vous tente en premier ? Je vous aide à la préparer, en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #baiedumontsaintmichel #normandie #bretagne",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : des moutons dans les herbus le long d'un chenal, le Mont-Saint-Michel au loin ; libellé « Autour de la baie » ; titre « Rayonner depuis Pontorson » et mention « Faites défiler ». Deuxième image : des huîtres ouvertes et du citron sur une planche ; libellé « Cancale » ; texte : « Cancale, à 29 km à vol d'oiseau. » Troisième image : le soleil sur la mer et les rochers à Saint-Malo, en noir et blanc ; libellé « Saint-Malo » ; texte : « Saint-Malo, à 40 km à vol d'oiseau. » Quatrième image : des maisons de granit au bord de la Rance, le viaduc de Dinan au-dessus ; libellé « Dinan » ; texte : « Dinan, à 41 km à vol d'oiseau. » Cinquième image : la grève à marée basse sous un ciel pâle ; libellé « Dans la baie » ; titre « Au centre de la baie » et mention « Écrivez-moi en message privé ».",
+    "id": "p048",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Rayonner depuis Pontorson"
+  },
+  {
+    "date": "2027-04-06",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/06.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/06.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/06-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/06-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/06-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/06-05.jpg"
+    ],
+    "legende": "Cette année, mai compte deux longs week-ends, et les voyageurs les ont déjà repérés.\n\nL'Ascension tombe le jeudi 6 mai, la Pentecôte le dimanche 16 mai, avec le lundi férié. Pour un logement dans la baie, ce sont des séjours courts : du jeudi au dimanche à l'Ascension, du samedi au lundi à la Pentecôte. Un séjour minimum adapté, un calendrier ouvert, et vos propres dates bloquées si vous comptez venir.\n\nChez Clés des Merveilles, vous bloquez vos dates quand vous voulez venir ; je vois avec vous le séjour minimum et l'ouverture du calendrier.\n\nVous gardez un des ponts pour vous ? Prévenez-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #pontsdemai",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : un mur de pierre et des fleurs blanches ; libellé « Propriétaires · mai » ; titre « Les ponts de mai » et mention « Faites défiler ». Deuxième image : des seaux de tulipes ; carte : « Deux longs week-ends » L'Ascension tombe le jeudi 6 mai, la Pentecôte le dimanche 16 mai, et le lundi 17 mai est férié. Des séjours courts : un séjour minimum adapté évite les trous dans le calendrier. Troisième image : des voilages blancs au soleil ; carte : « Ouvert assez loin » Les voyageurs des ponts réservent souvent tôt. Un calendrier ouvert assez loin leur laisse le choix. Quatrième image : les fleurs blanches du même mur, de près ; carte : « Prêt pour le printemps » Salon de jardin sorti, terrasse nettoyée, photos de printemps : le logement se montre sous son plus beau jour. Cinquième image : un bouquet jaune et blanc ; titre « Mai se prépare en avril » et mention « Écrivez-moi en message privé ».",
+    "id": "p049",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Les ponts de mai"
+  },
+  {
+    "date": "2027-04-09",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/09.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/09.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/09-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/09-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/09-04.jpg"
+    ],
+    "legende": "Pendant les vacances de printemps, la baie se vit très bien à hauteur d'enfant.\n\nUne balade à vélo, à plat, le long du Couesnon, dont on peut ne faire qu'une partie. Une sortie nature avec un guide agréé, en version courte. Et le bus ou la navette pour les petites jambes.\n\nPour les familles de Clés des Merveilles, des vélos peuvent être livrés au logement, avec un parcours GPS, sur demande.\n\nVous venez avec des enfants ? Racontez-moi votre séjour en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #enfamille #baiedumontsaintmichel #voieverte",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un goéland en vol au-dessus de l'eau ; libellé « En famille » ; titre « La baie en famille » et mention « Faites défiler ». Deuxième image : un chenal sinueux dans les herbus, le Mont-Saint-Michel au loin ; libellé « Vos questions » ; carte : « Une sortie nature ? » Une traversée découverte avec un guide agréé, en version courte, pour une première fois. Jamais sans guide. Troisième image : le Mont-Saint-Michel vu du ciel au-dessus des grèves ; libellé « Vos questions » ; carte : « Et si les jambes fatiguent ? » Le bus depuis la gare de Pontorson et la navette gratuite depuis les parkings évitent les longues marches. Quatrième image : le même goéland, ailes déployées, en gros plan ; libellé « En famille » ; titre « Petits pas, grands souvenirs » et mention « Écrivez-moi en message privé ».",
+    "id": "p050",
+    "serie": "voyageurs",
+    "bonus": false,
+    "evenement": null,
+    "titre": "La baie en famille"
+  },
+  {
+    "date": "2027-04-13",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/13.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/13.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/13-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/13-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/13-04.jpg"
+    ],
+    "legende": "C'est une question qui partage les propriétaires.\n\nAccepter les animaux, c'est apparaître dans les recherches des voyageurs qui filtrent « animaux acceptés ». Quelques règles simples suffisent : un nombre limité, des règles claires dans l'annonce, un ménage adapté après le séjour.\n\nDans la baie, plusieurs logements de Clés des Merveilles accueillent déjà les animaux.\n\nVous hésitez à accepter les animaux ? Posez-moi la question en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #animauxacceptes #locationsaisonniere",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un chien blotti sous un plaid en tricot orange ; libellé « Propriétaires · les animaux » ; titre « Les animaux, on accepte ? » et mention « Faites défiler ». Deuxième image : un dogue endormi dans un fauteuil rond ; libellé « Vos questions » ; carte : « Ça vaut le coup ? » Beaucoup de voyageurs cherchent avec le filtre « animaux acceptés ». Les accepter, c'est apparaître dans ces recherches. Troisième image : la tête du même chien sous le plaid orange, de près ; libellé « Vos questions » ; carte : « Et les précautions ? » Un nombre d'animaux limité, des règles claires dans l'annonce, et un ménage adapté après le séjour. Quatrième image : un chien couché sur un coussin au soleil, près d'une fenêtre ; libellé « Les animaux » ; titre « Un filtre de plus, des voyageurs en plus » et mention « Écrivez-moi en message privé ».",
+    "id": "p051",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Les animaux, on accepte ?"
+  },
+  {
+    "date": "2027-04-16",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/16.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/16.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/16-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/16-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/16-04.jpg"
+    ],
+    "legende": "Arriver en groupe sans voiture, c'est plus simple qu'on ne le croit.\n\nSur demande, un minibus de 9 places peut vous attendre à la gare de Pontorson. Sur demande aussi, vos bagages peuvent rester à la bagagerie le jour du départ. Et pour les journées, des vélos livrés au logement, avec un parcours GPS.\n\nCe sont des services que je propose autour des séjours de Clés des Merveilles.\n\nDites-moi l'heure de votre train et le nombre de voyageurs.\n\nÉcrivez-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #sansvoiture #baiedumontsaintmichel #sejournormandie",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un vélo aux pneus orange contre un mur blanc ; libellé « Sur demande » ; titre « Sans voiture, et sans valises » et mention « Faites défiler ». Deuxième image : un chemin de sable entre les dunes, au crépuscule ; carte : « Et depuis la gare ? » Sur demande, un minibus de 9 places peut attendre votre groupe à la gare de Pontorson. Troisième image : une vieille clé suspendue contre une porte en bois ; carte : « Le dernier jour ? » Les clés rendues, la journée reste à vous : sur demande, vos bagages attendent à la bagagerie jusqu'au train. Quatrième image : le chemin de sable entre les dunes, vu de plus loin ; libellé « À plusieurs » ; titre « À plusieurs, sans voiture » et mention « Écrivez-moi en message privé ».",
+    "id": "p052",
+    "serie": "voyageurs",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Sans voiture, et sans valises"
+  },
+  {
+    "date": "2027-04-20",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/20.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/20.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/20-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/20-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/20-04.jpg"
+    ],
+    "legende": "Dans la baie, les moutons font partie du paysage, et de la cuisine.\n\nIls pâturent les herbus, ces prés que la mer recouvre aux grandes marées, et leur viande a une appellation d'origine : « Prés-salés du Mont-Saint-Michel ». Dans les herbus, on les regarde de loin, sans traverser les troupeaux.\n\nLes voyageurs de Clés des Merveilles les croisent vite : depuis Pontorson, le Mont et ses herbus sont à 9 km, à vol d'oiseau.\n\nEnvie de goûter la baie ? Parlez-m'en en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #presales #baiedumontsaintmichel #normandie",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un mouton des prés-salés dans l'herbe, le Mont-Saint-Michel au loin ; libellé « Saveurs de la baie » ; titre « L'agneau de prés-salés » et mention « Faites défiler ». Deuxième image : le Mont-Saint-Michel au-dessus des herbus ; libellé « Vos questions » ; carte : « Pourquoi ce nom ? » Les moutons pâturent les herbus, ces prés que la mer recouvre aux grandes marées. « Prés-salés du Mont-Saint-Michel » est une appellation d'origine. Troisième image : un mouton des prés-salés dans l'herbe verte, de près ; libellé « Vos questions » ; carte : « Où voir les troupeaux ? » Dans les herbus autour du Mont. Restez à distance, ne traversez pas les troupeaux, et gardez votre chien près de vous. Quatrième image : la grève de la baie à marée basse, bancs de sable et chenaux sous un ciel nuageux ; libellé « Dans la baie » ; titre « Une saveur venue de la mer » et mention « Écrivez-moi en message privé ».",
+    "id": "p054",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "L'agneau de prés-salés"
+  },
+  {
+    "date": "2027-04-23",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/23.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/23.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/23-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/23-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/23-04.jpg"
+    ],
+    "legende": "Pas besoin d'un logement de magazine pour bien louer.\n\nUn voyageur juge surtout la propreté, le confort du lit et l'exactitude de l'annonce. Le reste s'améliore petit à petit, en commençant par l'essentiel : literie, lumière, petits équipements.\n\nEt si besoin, la décoration se fait sur demande : je la propose pour les logements de Clés des Merveilles.\n\nVous hésitez à vous lancer ? On en parle en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #amenagement",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un vase et des objets de décoration sur une console claire ; libellé « Propriétaires » ; titre « Un logement pas parfait ? » et mention « Faites défiler ». Deuxième image : un lit fait, oreillers et couette blancs ; libellé « Vos questions » ; carte : « Il faut tout refaire ? » Rarement. Un logement simple, propre et bien équipé se loue. On commence par la literie, la propreté et la lumière. Troisième image : un bouquet de roses et de bleuets ; libellé « Vos questions » ; carte : « Et la décoration ? » Quelques touches suffisent. Et si besoin, la décoration peut se faire sur demande. Quatrième image : le vase blanc et ses tiges séchées sur la console, de plus près ; libellé « Votre logement » ; titre « Simple, propre, bien équipé » et mention « Écrivez-moi en message privé ».",
+    "id": "p053",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Un logement pas parfait ?"
+  },
+  {
+    "date": "2027-04-27",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/27.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/27.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/27-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/27-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/27-04.jpg"
+    ],
+    "legende": "C'est votre maison, avant tout.\n\nVous voulez y passer une partie de l'été ? Bloquez ces semaines dans le calendrier, le plus tôt possible : une date déjà réservée par un voyageur ne se libère pas sans annulation. Le reste du temps, le logement accueille des voyageurs.\n\nChez Clés des Merveilles, vos dates passent d'abord : je les respecte, et les voyageurs réservent autour.\n\nEnvoyez-moi les semaines que vous gardez, en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #ete",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : des roses anciennes roses, de près ; libellé « Propriétaires · vos dates » ; titre « Je veux venir cet été ? » et mention « Faites défiler ». Deuxième image : des draps blancs froissés ; libellé « Vos questions » ; carte : « C'est possible ? » Bien sûr, c'est votre logement. Bloquez vos dates le plus tôt possible : une date déjà réservée par un voyageur ne se libère pas sans annulation. Troisième image : une maison de campagne aux lucarnes, sous un grand arbre ; libellé « Vos questions » ; carte : « Et le reste de l'année ? » Le logement vit entre vos séjours. Les week-ends, les vacances scolaires et l'arrière-saison ont aussi leurs voyageurs. Quatrième image : les mêmes roses, sous un autre angle ; libellé « Vos dates » ; titre « Votre maison, vos dates d'abord » et mention « Écrivez-moi en message privé ».",
+    "id": "p055",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Je veux venir cet été ?"
+  },
+  {
+    "date": "2027-04-30",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/30.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/30.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/30-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/30-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/30-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-04/30-05.jpg"
+    ],
+    "legende": "Le pont de l'Ascension approche, avec le jeudi 6 mai férié : de quoi voir toute la baie.\n\nUn programme possible : le Mont tôt le matin puis une traversée avec un guide agréé, Cancale et la pointe du Grouin, et pour finir les remparts de Saint-Malo.\n\nPour ces journées dehors, mes voyageurs de Clés des Merveilles peuvent demander une lunch box, à l'avance.\n\nDonnez-moi vos dates du pont, en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #baiedumontsaintmichel #weekendnormandie #saintmalo",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : des parcs à huîtres à marée basse ; libellé « Le pont de l'Ascension » ; titre « Un long week-end dans la baie » et mention « Faites défiler ». Deuxième image : le Mont-Saint-Michel au-dessus des herbus ; carte : « Le Mont, tôt le matin » Le Mont se visite plus au calme tôt le matin. Ensuite, une traversée de la baie avec un guide agréé, à l'heure qu'il fixe selon la marée. Jamais seul. Troisième image : des fleurs jaunes à la pointe du Grouin ; carte : « Cancale et le Grouin » Le marché aux huîtres de Cancale, puis le sentier des douaniers jusqu'à la pointe du Grouin, face à la baie. Quatrième image : un passage voûté des remparts de Saint-Malo ; carte : « Saint-Malo » Le tour des remparts, puis le Grand Bé à marée basse, si l'horaire le permet. Cinquième image : un goéland sur les remparts de Saint-Malo ; titre « Un long week-end, toute la baie » et mention « Écrivez-moi en message privé ».",
+    "id": "p056",
+    "serie": "saison",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Un long week-end dans la baie"
+  },
+  {
+    "date": "2027-05-04",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/04.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/04-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/04-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/04-04.jpg"
+    ],
+    "legende": "Un bon livret d'accueil répond aux questions avant qu'elles soient posées.\n\nLe wifi, les horaires, les appareils, le tri, les numéros utiles. Et ce que le voyageur demanderait à un voisin : le marché, une balade, l'horaire des marées. Il se sent chez lui plus vite, et les messages se font plus rares.\n\nAvec Clés des Merveilles, l'accueil et la remise des clés font partie de ma formule : le livret les prolonge.\n\nVous préparez l'accueil de cet été ? Je vous lis en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #livretdaccueil #locationsaisonniere",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un bouquet de fleurs roses, une tasse et un carnet près d'une fenêtre ; libellé « Propriétaires · l'accueil » ; titre « Le livret d'accueil, indispensable ? » et mention « Faites défiler ». Deuxième image : un salon clair à grandes fenêtres vu depuis une galerie ; libellé « Vos questions » ; carte : « Qu'est-ce qu'on y met ? » Le wifi, les horaires, les appareils, le tri, les numéros utiles. Et ce qu'on demanderait à un voisin : le marché, une balade, l'horaire des marées. Troisième image : une tasse et un carnet posés sur une table claire ; libellé « Vos questions » ; carte : « Papier ou numérique ? » Les deux se complètent : un livret sur la table, et le même envoyé avant l'arrivée. Quatrième image : une coquille garnie de plantes sur le plan d'une salle de bain ; libellé « L'accueil » ; titre « Les réponses avant les questions » et mention « Écrivez-moi en message privé ».",
+    "id": "p044",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Le livret d'accueil, indispensable ?"
+  },
+  {
+    "date": "2027-05-07",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/07.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/07.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/07-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/07-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/07-04.jpg"
+    ],
+    "legende": "Voyager avec son chien dans la baie, c'est possible, avec quelques repères.\n\nAu Mont, les chiens entrent dans le village et les musées, pas dans l'abbaye. Sur la plage de Cherrueix, ils sont acceptés toute l'année, en laisse. Dans les herbus, on les garde près de soi, à cause des moutons.\n\nCôté logement, plusieurs maisons de Clés des Merveilles accueillent les animaux. Réservation via Airbnb, Booking ou Abritel.\n\nVous venez avec votre chien ? Dites-le-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #chien #baiedumontsaintmichel #animauxacceptes",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un chien roulé en boule sur fond blanc ; libellé « Voyager avec un chien » ; titre « La baie avec votre chien » et mention « Faites défiler ». Deuxième image : le Mont-Saint-Michel derrière des fleurs jaunes, sous un ciel bleu ; libellé « Au Mont » ; carte : « Mon chien peut-il entrer ? » Oui dans le village et les musées. Non dans l'abbaye et l'église, sauf chiens guides ou d'assistance. Dans les navettes, les petits chiens voyagent dans un panier. Troisième image : une grève immense à marée basse et ses chenaux ; libellé « À la plage » ; carte : « Tenus en laisse » Sur la plage de Cherrueix, les chiens sont acceptés toute l'année, tenus en laisse. Dans les herbus, gardez-les près de vous : les moutons y pâturent. Quatrième image : le même chien endormi, de plus près ; libellé « Avec votre chien » ; titre « Quatre pattes, bienvenues aussi » et mention « Écrivez-moi en message privé ».",
+    "id": "p057",
+    "serie": "voyageurs",
+    "bonus": false,
+    "evenement": null,
+    "titre": "La baie avec votre chien"
+  },
+  {
+    "date": "2027-05-11",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/11.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/11.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/11-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/11-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/11-04.jpg"
+    ],
+    "legende": "Les petites choses qui font un bon accueil.\n\nUn voyageur qui arrive tard apprécie de trouver le nécessaire : de quoi se laver, faire la vaisselle, préparer un café et un premier repas. Quelques consommables bien choisis évitent une course le premier soir.\n\nPour chaque logement de Clés des Merveilles, c'est dans ma formule : les consommables et les produits d'accueil sont renouvelés entre les séjours.\n\nJe vous détaille ce qui est compris, en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #accueil",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un diffuseur, une bougie et des serviettes roulées ; libellé « Propriétaires · l'accueil » ; titre « Les consommables, on prévoit quoi ? » et mention « Faites défiler ». Deuxième image : une baignoire près d'une fenêtre, parquet en bois ; libellé « Vos questions » ; carte : « Le minimum ? » Papier toilette, savon, liquide vaisselle, éponge, sacs poubelle. Et pour la cuisine : sel, poivre, huile, café, thé, sucre. Troisième image : des serviettes blanches roulées sur un lit ; libellé « Vos questions » ; carte : « Qui les remplace ? » Dans la formule, les consommables et les produits d'accueil sont renouvelés entre les séjours. Le détail se voit ensemble, à la visite. Quatrième image : une bougie allumée et un diffuseur, de plus près ; libellé « L'accueil » ; titre « Le premier soir, rien ne manque » et mention « Écrivez-moi en message privé ».",
+    "id": "p059",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Les consommables, on prévoit quoi ?"
+  },
+  {
+    "date": "2027-05-14",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/14.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/14.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/14-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/14-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/14-04.jpg"
+    ],
+    "legende": "La baie est un carrefour du vélo.\n\nLa Véloscénie arrive de Paris, la Vélomaritime longe la côte, et la Régalante suit le Couesnon depuis Pontorson. Pour les cyclistes au long cours, Pontorson est une étape toute trouvée, avec une gare et une voie verte.\n\nEt pour ceux qui viennent sans vélo, je fais livrer des vélos au logement, chez Clés des Merveilles, avec un parcours GPS.\n\nVous arrivez à vélo ? Indiquez-moi vos étapes en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #velo #veloscenie #baiedumontsaintmichel",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un vélo à panier fleuri contre un mur de pierre ; libellé « À vélo » ; titre « À vélo depuis Paris ? » et mention « Faites défiler ». Deuxième image : un chemin dans les herbes sous un ciel de couchant ; libellé « Vos questions » ; carte : « Ça existe ? » Oui. La Véloscénie relie Paris au Mont-Saint-Michel par les petites routes et les voies vertes. La Vélomaritime, le long de la Manche, y passe aussi. Troisième image : le Couesnon à marée basse sous un ciel rose, le Mont-Saint-Michel au fond ; libellé « Vos questions » ; carte : « Et à Pontorson ? » La Régalante, une voie verte, longe le Couesnon depuis Pontorson. Les règles d'accès des vélos au pied du Mont varient selon la saison : regardez-les avant de partir. Quatrième image : le même chemin, vu de plus loin ; libellé « À vélo » ; titre « Arriver à vélo, rester un peu » et mention « Écrivez-moi en message privé ».",
+    "id": "p060",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "À vélo depuis Paris ?"
+  },
+  {
+    "date": "2027-05-18",
+    "type": "image",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/18.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/18.jpg"
+    ],
+    "legende": "Les herbus à marée basse, le chenal qui serpente, et le Mont tout au fond.\n\nAu printemps, les prés salés reverdissent et la baie retrouve ses couleurs. Mon conseil aux voyageurs de Clés des Merveilles : y venir tôt le matin ou au coucher du soleil. Le Mont est à 9 km de Pontorson, à vol d'oiseau.\n\nOn y va en restant sur les chemins, et on laisse la grève aux sorties avec un guide agréé.\n\nLes herbus vous font envie ? Parlons de votre séjour en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #baiedumontsaintmichel #montsaintmichel #printemps",
+    "alt_text": "Photo : le Mont-Saint-Michel au loin, un chenal dans les herbus verts. Logo CDM Conciergerie en haut.",
+    "id": "p062",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": ""
+  },
+  {
+    "date": "2027-05-21",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/21.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/21.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/21-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/21-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/21-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/21-05.jpg"
+    ],
+    "legende": "Un bon séjour commence avant l'arrivée.\n\nQuelques messages bien placés évitent la plupart des questions et des retards : après la réservation, quelques jours avant, et la veille. L'adresse, l'accès, le stationnement, et une question simple : à quelle heure pensez-vous arriver ?\n\nChez Clés des Merveilles, ces échanges font partie de ma formule, dans la langue du voyageur, avant, pendant et après le séjour.\n\nVous voulez voir comment ils se passent ? Demandez-le-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #accueil",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : des gouttes de pluie sur une vitre ; libellé « Propriétaires · les messages » ; titre « Les messages avant l'arrivée » et mention « Faites défiler ». Deuxième image : un bouquet de dahlias blancs ; carte : « Quand écrire ? » Après la réservation, puis quelques jours avant l'arrivée, et la veille. Trois messages suffisent souvent. Troisième image : un lit aux oreillers blancs et une lampe de chevet ; carte : « Qu'est-ce qu'on dit ? » L'adresse, l'accès, le stationnement. Et une question simple : à quelle heure pensez-vous arriver ? Quatrième image : un bouquet de fleurs jaunes et blanches ; carte : « Et les coordonnées ? » Les échanges passent d'abord par la messagerie de la plateforme. C'est plus simple pour tout le monde, et tout reste écrit. Cinquième image : le même lit, de près ; titre « Bien informé, bien arrivé » et mention « Écrivez-moi en message privé ».",
+    "id": "p061",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Les messages avant l'arrivée"
+  },
+  {
+    "date": "2027-05-25",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/25.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/25.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/25-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/25-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/25-04.jpg"
+    ],
+    "legende": "Une nuit, un week-end, une semaine ?\n\nLa durée minimum se règle comme un prix : selon la saison et la demande. Plus stricte quand tout le monde veut venir, plus souple quand les semaines sont calmes. Avant l'été, c'est un réglage à revoir.\n\nDans les annonces des logements de Clés des Merveilles, c'est un réglage que je revois avec vous.\n\nUn doute sur votre durée minimum ? Écrivez-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #proprietaire #locationsaisonniere #calendrier",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : des voilages blancs dans la lumière du matin ; libellé « Propriétaires · le calendrier » ; titre « Un séjour minimum, c'est utile ? » et mention « Faites défiler ». Deuxième image : un bouquet de tulipes roses dans un vase en verre ; libellé « Vos questions » ; carte : « Pourquoi un minimum ? » Chaque départ demande un ménage et un change de linge, que le séjour soit court ou long. Troisième image : le pignon d'une maison de pierre ; libellé « Vos questions » ; carte : « Basse saison, ponts ? » En basse saison, on peut assouplir : une nuit en semaine attire cyclistes et randonneurs. Pendant les ponts, un minimum plus long a du sens. Quatrième image : les mêmes voilages blancs, de plus près ; libellé « Le calendrier » ; titre « La bonne durée, au bon moment » et mention « Écrivez-moi en message privé ».",
+    "id": "p063",
+    "serie": "proprietaires",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Un séjour minimum, c'est utile ?"
+  },
+  {
+    "date": "2027-05-28",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/28.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/28.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/28-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/28-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/28-04.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/28-05.jpg"
+    ],
+    "legende": "Un sentier de randonnée célèbre passe tout près : le GR 34.\n\nLe GR 34, le sentier des douaniers, longe la côte bretonne à partir du Mont-Saint-Michel. Une étape à la journée suffit pour découvrir le littoral à pied.\n\nPour une nuit d'étape, j'accueille aussi les randonneurs chez Clés des Merveilles, à Pontorson, à 9 km du Mont à vol d'oiseau.\n\nPour dormir avant ou après votre étape, prévenez-moi en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #gr34 #randonnee #baiedumontsaintmichel",
+    "alt_text": "Carrousel de cinq images, logo CDM Conciergerie en haut de chaque image. Première image : un chemin de sable entre les dunes, au crépuscule ; libellé « À pied » ; titre « Le GR 34, ça commence ici ? » et mention « Faites défiler ». Deuxième image : la grève de Saint-Benoît-des-Ondes, le Mont au loin ; carte : « Où commence-t-il ? » Sur la côte, il part du Mont-Saint-Michel. Le sentier des douaniers file ensuite tout le long du littoral breton. Troisième image : une côte rocheuse au-dessus de la mer ; carte : « C'est long ? » Très long. Mais une étape d'une journée suffit pour en goûter les paysages. Quatrième image : un chenal dans les herbus, le Mont au loin ; carte : « Et pour dormir ? » Les randonneurs cherchent souvent une nuit d'étape. Pontorson est à 9 km du Mont, à vol d'oiseau. Cinquième image : des herbes de dune contre le ciel du soir ; libellé « À pied » ; titre « Un sentier, un premier pas » et mention « Écrivez-moi en message privé ».",
+    "id": "p064",
+    "serie": "baie",
+    "bonus": false,
+    "evenement": null,
+    "titre": "Le GR 34, ça commence ici ?"
+  },
+  {
+    "date": "2027-05-30",
+    "type": "carrousel",
+    "image_url": "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/30.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/30.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/30-02.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/30-03.jpg",
+      "https://raw.githubusercontent.com/tomhodet/cdm-insta/main/calendrier/2027-05/30-04.jpg"
+    ],
+    "legende": "Bonne fête à toutes les mères.\n\nEt si le cadeau, cette année, c'était du temps ? Un week-end dans la baie, un petit-déjeuner au logement, une table réservée à Pontorson le soir. Et entre les deux, la baie à son rythme.\n\nLe petit-déjeuner et la table se préparent sur demande : avec Clés des Merveilles, je les organise sur place. Le séjour, lui, se réserve via Airbnb, Booking ou Abritel.\n\nRacontez-moi le week-end que vous imaginez, en message privé.\n\nÀ Pontorson, et tout autour de la baie.",
+    "premier_commentaire": "#clesdesmerveilles #pontorson #fetedesmeres #baiedumontsaintmichel #normandie",
+    "alt_text": "Carrousel de quatre images, logo CDM Conciergerie en haut de chaque image. Première image : un bouquet de roses pêche dans un vase ; libellé « 30 mai » ; titre « Pour la fête des mères » et mention « Faites défiler ». Deuxième image : la grève à marée basse sous un ciel clair ; libellé « Offrir du temps » ; texte : « Un week-end dans la baie, rien qu'à elle. » Troisième image : une tasse de café sur une table au soleil ; libellé « Sur demande » ; texte : « Un petit-déjeuner le matin, une table réservée le soir. » Quatrième image : les mêmes roses pêche, de plus près ; libellé « Bonne fête » ; titre « Bonne fête, à toutes les mères » et mention « Écrivez-moi en message privé ».",
+    "id": "p065",
+    "serie": "evenement",
+    "bonus": true,
+    "evenement": "Fête des mères",
+    "titre": "Pour la fête des mères"
   }
 ]
